@@ -6,5 +6,5 @@ TOP Page
 * [[1.2テストページ]]
 * [[1.3テストページ]]
 
-* [test](test/1.1-テストページ.md)
+* [test](test/Test.md)
 
